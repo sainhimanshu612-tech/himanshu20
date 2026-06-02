@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI';
+}
+
+body {
+    background: #0f0f0f;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: black;
+}
+
+.navbar h1 {
+    color: gold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin: 0 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') no-repeat center/cover;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.6);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay h2 {
+    font-size: 40px;
+}
+
+.overlay button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+}
+
+/* Services */
+.services {
+    padding: 50px;
+    text-align: center;
+}
+
+.service-box {
+    display: inline-block;
+    background: #1a1a1a;
+    margin: 15px;
+    padding: 25px;
+    border-radius: 10px;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    transform: scale(1.1);
+    background: gold;
+    color: black;
+}
+
+/* Gallery */
+.gallery {
+    padding: 50px;
+    text-align: center;
+}
+
+.images img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Booking */
+.booking {
+    padding: 50px;
+    text-align: center;
+}
+
+.booking input {
+    padding: 10px;
+    margin: 10px;
+}
+
+.booking button {
+    padding: 10px 20px;
+    background: gold;
+    border: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}

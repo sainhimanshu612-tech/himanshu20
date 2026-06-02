@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login - 7 Star Salon</title>
+
+<link rel="stylesheet" href="../static/login.css">
+</head>
+
+<body>
+
+<div class="login-box">
+    <h2>Login</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <input type="text" name="name" placeholder="Username" required>
+        <input type="password" name="password" placeholder="password" required>
+
+        <button type="submit">Login</button>
+        <p> <a href="{% url 'register'%}">sing in</a></p>
+      
+      
+    </form>
+
+    
+
+</div>
+
+</body>
+</html>

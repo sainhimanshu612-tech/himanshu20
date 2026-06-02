@@ -1,0 +1,34 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login - 7 Star Salon</title>
+
+<link rel="stylesheet" href="../static/login.css">
+</head>
+
+<body>
+
+<div class="login-box">
+    <h2>register</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <input type="text" name="name" placeholder="Username" required>
+        <input type="email" name="email" placeholder="eamil" required>
+        <input type="password" name="password1" placeholder="Password" required>
+        <input type="password" name="password2" placeholder="confarm Password" required>
+        <p style="color: rgb(241, 7, 50);">
+            {{error}}
+        </p>
+        <input type="file" name="photo" accept="image/*" placeholder="photo" required>
+
+        <button type="submit">Register</button>
+    </form>
+
+</div>
+
+</body>
+</html>
